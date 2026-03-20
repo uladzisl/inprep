@@ -1,7 +1,7 @@
 # 📘 Interview Notes
 
 ## Java
-- keywords(keywords.md)
+- [keywords](keywords.md)
 - Streams
 - Multithreading
 
